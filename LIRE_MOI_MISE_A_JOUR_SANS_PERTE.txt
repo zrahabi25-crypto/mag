@@ -1,0 +1,32 @@
+================================================================================
+SARL EL HOUDA TRANS ERP — MISE À JOUR v48 (SANS TOUCHER À LA BASE DE DONNÉES)
+================================================================================
+
+Cette archive est une MISE À JOUR SÉCURISÉE pour un serveur déjà en service.
+Elle NE CONTIENT PAS le fichier "el_houda_trans.db" afin de garantir à 100%
+qu'aucune donnée, opération, facture ou mouvement de stock en cours ne sera écrasé.
+
+CONTENU DE LA MISE À JOUR :
+  1. server.py          -> Moteur serveur mis à jour (Suppression Directeur + Intégrité Stock)
+  2. static/index.html  -> Interface mise à jour (Boutons Supprimer réservés au Directeur)
+  3. Sauvegarder_BD_Avant_MAJ.bat -> Script de sauvegarde rapide avant mise à jour
+
+PROCÉDURE DE MISE À JOUR (30 SECONDES — ZERO PERTE DE DONNÉES) :
+  1. Fermez la fenêtre noire du serveur ERP (si elle est ouverte).
+  2. Par sécurité, copiez votre fichier "el_houda_trans.db" actuel ailleurs
+     (ou double-cliquez sur Sauvegarder_BD_Avant_MAJ.bat).
+  3. Copiez UNIQUEMENT les deux fichiers suivants dans votre dossier actuel
+     "EL_HOUDA_TRANS_ERP_WebApp" en acceptant de remplacer :
+       - server.py
+       - static\index.html
+  4. Relancez "Lancer_EL_HOUDA_ERP.bat".
+  5. Dans votre navigateur, appuyez sur Ctrl + F5 pour charger la nouvelle interface.
+
+================================================================================
+تحديث آمن للنسخة v48 — بدون المساس بقاعدة البيانات (el_houda_trans.db)
+================================================================================
+1. أغلق نافذة الخادم السوداء (إذا كانت مفتوحة).
+2. انسخ فقط الملفين: (server.py) و (static\index.html) والصقهما داخل مجلد
+   التطبيق الذي تعمل عليه حالياً ووافق على الاستبدال.
+   (هذا الملف المضغوط لا يحتوي على el_houda_trans.db، لذلك بياناتك محمية 100%).
+3. أعد تشغيل التطبيق عبر Lancer_EL_HOUDA_ERP.bat ثم اضغط Ctrl + F5 في المتصفح.

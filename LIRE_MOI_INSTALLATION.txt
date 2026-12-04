@@ -1,0 +1,25 @@
+========================================================================
+  SARL EL HOUDA TRANS — GUIDE D'INSTALLATION RAPIDE (SERVEUR & RÉSEAU)
+========================================================================
+
+1. SUR LE PC SERVEUR (UNE SEULE FOIS) :
+   - Décompressez ce dossier dans C:\EL_HOUDA_ERP
+   - Faites un clic droit sur "Installer_et_Lancer_Serveur.bat"
+     -> "Exécuter en tant qu'administrateur" (Run as Administrator).
+   - Le script ouvre automatiquement le port 8090 dans le Pare-feu,
+     crée un raccourci sur le Bureau et démarre le serveur central.
+   - Laissez la fenêtre noire ouverte (ne la fermez pas).
+
+2. SUR LES AUTRES PC, TABLETTES ET TÉLÉPHONES DES EMPLOYÉS :
+   - Connectez l'appareil au même réseau (Wi-Fi / LAN).
+   - Ouvrez Google Chrome ou Edge et saisissez le lien affiché
+     dans la fenêtre noire (ex: http://192.168.100.254:8090).
+   - Aucune installation n'est nécessaire sur les appareils des employés.
+
+3. COMPTES PAR DÉFAUT :
+   - DIRECTEUR : admin2026    (Contrôle total + Stock Initial + Sauvegardes)
+   - GERANT1   : gerant12026  (Direction Générale)
+   - MAGASIN   : mag2026      (Stock, CUMP, BC, BR, BS, OM, Flotte)
+   - FINANCE   : fin2026      (Fournisseurs, Sous-Traitants, Clients, Factures)
+   - RH        : rh2026       (Personnel PCPAIE, Transferts, Paie CCP)
+========================================================================

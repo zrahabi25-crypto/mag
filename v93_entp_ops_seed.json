@@ -1,0 +1,3602 @@
+[
+  {
+    "date_op": "31/03/2025",
+    "num_fact": "11392/03",
+    "montant_ht": 64524.87,
+    "tva": 12259.73,
+    "montant_ttc": 76784.6,
+    "reglement": 76784.6,
+    "date_reglement": "11/12/2025",
+    "observation": "chéque 7362042"
+  },
+  {
+    "date_op": "31/03/2025",
+    "num_fact": "11523/03",
+    "montant_ht": 24089.28,
+    "tva": 4576.96,
+    "montant_ttc": 28666.24,
+    "reglement": 28666.24,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2025",
+    "num_fact": "11383/03",
+    "montant_ht": 12247.78,
+    "tva": 2327.08,
+    "montant_ttc": 14574.86,
+    "reglement": 14574.86,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2025",
+    "num_fact": "40794/03",
+    "montant_ht": 35488.68,
+    "tva": 6742.85,
+    "montant_ttc": 42231.53,
+    "reglement": 42231.53,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12275/04",
+    "montant_ht": 23906.46,
+    "tva": 4542.23,
+    "montant_ttc": 28448.69,
+    "reglement": 28448.69,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12268/04",
+    "montant_ht": 70977.36,
+    "tva": 13485.7,
+    "montant_ttc": 84463.06,
+    "reglement": 84463.06,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12369/04",
+    "montant_ht": 26407.41,
+    "tva": 5017.41,
+    "montant_ttc": 31424.82,
+    "reglement": 31424.82,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12368/04",
+    "montant_ht": 35345.3,
+    "tva": 6715.61,
+    "montant_ttc": 42060.91,
+    "reglement": 42060.91,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12371/04",
+    "montant_ht": 22105.74,
+    "tva": 4200.09,
+    "montant_ttc": 26305.83,
+    "reglement": 26305.83,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12370/04",
+    "montant_ht": 21508.29,
+    "tva": 4086.58,
+    "montant_ttc": 25594.87,
+    "reglement": 25594.87,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12072/04",
+    "montant_ht": 24196.83,
+    "tva": 4597.4,
+    "montant_ttc": 28794.23,
+    "reglement": 28794.23,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12070/04",
+    "montant_ht": 12259.73,
+    "tva": 2329.35,
+    "montant_ttc": 14589.08,
+    "reglement": 14589.08,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12049/04",
+    "montant_ht": 11937.11,
+    "tva": 2268.05,
+    "montant_ttc": 14205.16,
+    "reglement": 14205.16,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12046/04",
+    "montant_ht": 48393.65,
+    "tva": 9194.79,
+    "montant_ttc": 57588.44,
+    "reglement": 57588.44,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "41288/04",
+    "montant_ht": 36210.4,
+    "tva": 6879.98,
+    "montant_ttc": 43090.38,
+    "reglement": 43090.38,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "41277/04",
+    "montant_ht": 43016.58,
+    "tva": 8173.15,
+    "montant_ttc": 51189.73,
+    "reglement": 51189.73,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12239/04",
+    "montant_ht": 24047.46,
+    "tva": 4569.02,
+    "montant_ttc": 28616.48,
+    "reglement": 28616.48,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2025",
+    "num_fact": "12058/04",
+    "montant_ht": 30768.8,
+    "tva": 5846.07,
+    "montant_ttc": 36614.87,
+    "reglement": 36614.87,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "41819/05",
+    "montant_ht": 45884.35,
+    "tva": 8718.03,
+    "montant_ttc": 54602.38,
+    "reglement": 54602.38,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "41818/05",
+    "montant_ht": 53394.34,
+    "tva": 10144.92,
+    "montant_ttc": 63539.26,
+    "reglement": 63539.26,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12492/05",
+    "montant_ht": 16059.52,
+    "tva": 3051.31,
+    "montant_ttc": 19110.83,
+    "reglement": 19110.83,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12458/05",
+    "montant_ht": 31294.57,
+    "tva": 5945.97,
+    "montant_ttc": 37240.54,
+    "reglement": 37240.54,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12615/05",
+    "montant_ht": 23898.1,
+    "tva": 4540.64,
+    "montant_ttc": 28438.74,
+    "reglement": 28438.74,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12620/05",
+    "montant_ht": 23898.1,
+    "tva": 4540.64,
+    "montant_ttc": 28438.74,
+    "reglement": 28438.74,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12670/05",
+    "montant_ht": 29872.63,
+    "tva": 5675.8,
+    "montant_ttc": 35548.43,
+    "reglement": 35548.43,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12678/05",
+    "montant_ht": 14988.9,
+    "tva": 2847.89,
+    "montant_ttc": 17836.79,
+    "reglement": 17836.79,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12680/05",
+    "montant_ht": 16131.22,
+    "tva": 3064.93,
+    "montant_ttc": 19196.15,
+    "reglement": 19196.15,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12473/05",
+    "montant_ht": 20970.59,
+    "tva": 3984.41,
+    "montant_ttc": 24955.0,
+    "reglement": 24955.0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12470/05",
+    "montant_ht": 11324.11,
+    "tva": 2151.58,
+    "montant_ttc": 13475.69,
+    "reglement": 13475.69,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12693/05",
+    "montant_ht": 29520.13,
+    "tva": 5608.82,
+    "montant_ttc": 35128.95,
+    "reglement": 35128.95,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "12702/05",
+    "montant_ht": 23551.57,
+    "tva": 4474.8,
+    "montant_ttc": 28026.37,
+    "reglement": 28026.37,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/05/2025",
+    "num_fact": "41896/06",
+    "montant_ht": 41678.29,
+    "tva": 7918.88,
+    "montant_ttc": 49597.17,
+    "reglement": 49597.17,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "13277/06",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12961/06",
+    "montant_ht": 43781.31,
+    "tva": 8318.45,
+    "montant_ttc": 52099.76,
+    "reglement": 52099.76,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12959/06",
+    "montant_ht": 33756.06,
+    "tva": 6413.65,
+    "montant_ttc": 40169.71,
+    "reglement": 40169.71,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12948/06",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12949/06",
+    "montant_ht": 35847.15,
+    "tva": 6810.96,
+    "montant_ttc": 42658.11,
+    "reglement": 42658.11,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12951/06",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12952/06",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "13281/06",
+    "montant_ht": 30063.8,
+    "tva": 5712.12,
+    "montant_ttc": 35775.92,
+    "reglement": 35775.92,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12953/06",
+    "montant_ht": 16131.22,
+    "tva": 3064.93,
+    "montant_ttc": 19196.15,
+    "reglement": 19196.15,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12861/06",
+    "montant_ht": 71396.78,
+    "tva": 13565.39,
+    "montant_ttc": 84962.17,
+    "reglement": 84962.17,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12955/06",
+    "montant_ht": 71654.87,
+    "tva": 13614.43,
+    "montant_ttc": 85269.3,
+    "reglement": 85269.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "12956/06",
+    "montant_ht": 73880.98,
+    "tva": 14037.39,
+    "montant_ttc": 87918.37,
+    "reglement": 87918.37,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "42334/06",
+    "montant_ht": 40360.3,
+    "tva": 7668.46,
+    "montant_ttc": 48028.76,
+    "reglement": 48028.76,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "42096/06",
+    "montant_ht": 100754.38,
+    "tva": 19143.33,
+    "montant_ttc": 119897.71,
+    "reglement": 119897.71,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "42331/06",
+    "montant_ht": 37854.59,
+    "tva": 7192.37,
+    "montant_ttc": 45046.96,
+    "reglement": 45046.96,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/06/2025",
+    "num_fact": "42093/06",
+    "montant_ht": 32501.42,
+    "tva": 6175.27,
+    "montant_ttc": 38676.69,
+    "reglement": 38676.69,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13353/07",
+    "montant_ht": 9559.25,
+    "tva": 1816.26,
+    "montant_ttc": 11375.51,
+    "reglement": 11375.51,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13595/07",
+    "montant_ht": 16441.89,
+    "tva": 3123.96,
+    "montant_ttc": 19565.85,
+    "reglement": 19565.85,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13597/07",
+    "montant_ht": 17206.64,
+    "tva": 3269.26,
+    "montant_ttc": 20475.9,
+    "reglement": 20475.9,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13341/07",
+    "montant_ht": 20809.26,
+    "tva": 3953.76,
+    "montant_ttc": 24763.02,
+    "reglement": 24763.02,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13391/07",
+    "montant_ht": 25809.95,
+    "tva": 4903.89,
+    "montant_ttc": 30713.84,
+    "reglement": 30713.84,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13511/07",
+    "montant_ht": 29872.63,
+    "tva": 5675.8,
+    "montant_ttc": 35548.43,
+    "reglement": 35548.43,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13615/07",
+    "montant_ht": 45167.41,
+    "tva": 8581.81,
+    "montant_ttc": 53749.22,
+    "reglement": 53749.22,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13499/07",
+    "montant_ht": 85421.38,
+    "tva": 16230.06,
+    "montant_ttc": 101651.44,
+    "reglement": 101651.44,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13553/07",
+    "montant_ht": 14109.44,
+    "tva": 2680.79,
+    "montant_ttc": 16790.23,
+    "reglement": 16790.23,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13365/07",
+    "montant_ht": 29251.27,
+    "tva": 5557.74,
+    "montant_ttc": 34809.01,
+    "reglement": 34809.01,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13362/07",
+    "montant_ht": 33720.21,
+    "tva": 6406.84,
+    "montant_ttc": 40127.05,
+    "reglement": 40127.05,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13476/07",
+    "montant_ht": 29036.19,
+    "tva": 5516.88,
+    "montant_ttc": 34553.07,
+    "reglement": 34553.07,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13349/07",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 38392.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13497/07",
+    "montant_ht": 20970.59,
+    "tva": 3984.41,
+    "montant_ttc": 24955.0,
+    "reglement": 24955.0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13332/07",
+    "montant_ht": 53329.81,
+    "tva": 10132.66,
+    "montant_ttc": 63462.47,
+    "reglement": 63462.47,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13361/07",
+    "montant_ht": 20970.59,
+    "tva": 3984.41,
+    "montant_ttc": 24955.0,
+    "reglement": 24955.0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13630/07",
+    "montant_ht": 21938.46,
+    "tva": 4168.31,
+    "montant_ttc": 26106.77,
+    "reglement": 26106.77,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/07/2025",
+    "num_fact": "13348/07",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "42960/08",
+    "montant_ht": 36488.81,
+    "tva": 6932.87,
+    "montant_ttc": 43421.68,
+    "reglement": 43421.68,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "42736/08",
+    "montant_ht": 43207.76,
+    "tva": 8209.47,
+    "montant_ttc": 51417.23,
+    "reglement": 51417.23,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "43012/08",
+    "montant_ht": 38834.41,
+    "tva": 7378.54,
+    "montant_ttc": 46212.95,
+    "reglement": 46212.95,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "42952/08",
+    "montant_ht": 65719.78,
+    "tva": 12486.76,
+    "montant_ttc": 78206.54,
+    "reglement": 78206.54,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "42949/08",
+    "montant_ht": 62732.51,
+    "tva": 11919.18,
+    "montant_ttc": 74651.69,
+    "reglement": 74651.69,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "42947/08",
+    "montant_ht": 53770.73,
+    "tva": 10216.44,
+    "montant_ttc": 63987.17,
+    "reglement": 63987.17,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14550/08",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14516/08",
+    "montant_ht": 36175.75,
+    "tva": 6873.39,
+    "montant_ttc": 43049.14,
+    "reglement": 43049.14,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14012/08",
+    "montant_ht": 74526.22,
+    "tva": 14159.98,
+    "montant_ttc": 88686.2,
+    "reglement": 88686.2,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14608/08",
+    "montant_ht": 23228.95,
+    "tva": 4413.5,
+    "montant_ttc": 27642.45,
+    "reglement": 27642.45,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14065/08",
+    "montant_ht": 22583.7,
+    "tva": 4290.9,
+    "montant_ttc": 26874.6,
+    "reglement": 26874.6,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14027/08",
+    "montant_ht": 94561.2,
+    "tva": 17966.63,
+    "montant_ttc": 112527.83,
+    "reglement": 112527.83,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14597/08",
+    "montant_ht": 20970.59,
+    "tva": 3984.41,
+    "montant_ttc": 24955.0,
+    "reglement": 24955.0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14008/08",
+    "montant_ht": 12904.97,
+    "tva": 2451.94,
+    "montant_ttc": 15356.91,
+    "reglement": 15356.91,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14553/08",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14087/08",
+    "montant_ht": 30063.6,
+    "tva": 5712.08,
+    "montant_ttc": 35775.68,
+    "reglement": 35775.68,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14459/08",
+    "montant_ht": 34413.26,
+    "tva": 6538.52,
+    "montant_ttc": 40951.78,
+    "reglement": 40951.78,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14598/08",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14610/08",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 38392.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14555/08",
+    "montant_ht": 25809.95,
+    "tva": 4903.89,
+    "montant_ttc": 30713.84,
+    "reglement": 30713.84,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14607/08",
+    "montant_ht": 36617.86,
+    "tva": 6957.39,
+    "montant_ttc": 43575.25,
+    "reglement": 43575.25,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14001/08",
+    "montant_ht": 32585.06,
+    "tva": 6191.16,
+    "montant_ttc": 38776.22,
+    "reglement": 38776.22,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14029/08",
+    "montant_ht": 42328.32,
+    "tva": 8042.38,
+    "montant_ttc": 50370.7,
+    "reglement": 50370.7,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14118/08",
+    "montant_ht": 15294.78,
+    "tva": 2906.01,
+    "montant_ttc": 18200.79,
+    "reglement": 18200.79,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/08/2025",
+    "num_fact": "14114/08",
+    "montant_ht": 19118.48,
+    "tva": 3632.51,
+    "montant_ttc": 22750.99,
+    "reglement": 22750.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "43499/09",
+    "montant_ht": 84121.31,
+    "tva": 15983.05,
+    "montant_ttc": 100104.36,
+    "reglement": 100104.36,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "43150/09",
+    "montant_ht": 40148.82,
+    "tva": 7628.28,
+    "montant_ttc": 47777.1,
+    "reglement": 47777.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "43525/09",
+    "montant_ht": 34413.26,
+    "tva": 6538.52,
+    "montant_ttc": 40951.78,
+    "reglement": 40951.78,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "43515/09",
+    "montant_ht": 46649.09,
+    "tva": 8863.33,
+    "montant_ttc": 55512.42,
+    "reglement": 55512.42,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "14644/09",
+    "montant_ht": 26132.57,
+    "tva": 4965.19,
+    "montant_ttc": 31097.76,
+    "reglement": 31097.76,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "15152/09",
+    "montant_ht": 42328.32,
+    "tva": 8042.38,
+    "montant_ttc": 50370.7,
+    "reglement": 50370.7,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "15126/09",
+    "montant_ht": 35488.68,
+    "tva": 6742.85,
+    "montant_ttc": 42231.53,
+    "reglement": 42231.53,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "14730/09",
+    "montant_ht": 45167.41,
+    "tva": 8581.81,
+    "montant_ttc": 53749.22,
+    "reglement": 53749.22,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "14647/09",
+    "montant_ht": 28438.74,
+    "tva": 5403.36,
+    "montant_ttc": 33842.1,
+    "reglement": 33842.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "14624/09",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "15134/09",
+    "montant_ht": 6452.49,
+    "tva": 1225.97,
+    "montant_ttc": 7678.46,
+    "reglement": 7678.46,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "14724/09",
+    "montant_ht": 73655.14,
+    "tva": 13994.48,
+    "montant_ttc": 87649.62,
+    "reglement": 87649.62,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "15142/09",
+    "montant_ht": 83038.91,
+    "tva": 15777.39,
+    "montant_ttc": 98816.3,
+    "reglement": 98816.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "15143/09",
+    "montant_ht": 24519.46,
+    "tva": 4658.7,
+    "montant_ttc": 29178.16,
+    "reglement": 29178.16,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/09/2025",
+    "num_fact": "15145/09",
+    "montant_ht": 26293.88,
+    "tva": 4995.84,
+    "montant_ttc": 31289.72,
+    "reglement": 31289.72,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15809/10",
+    "montant_ht": 15453.84,
+    "tva": 2936.23,
+    "montant_ttc": 18390.07,
+    "reglement": 18390.07,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15695/10",
+    "montant_ht": 23874.2,
+    "tva": 4536.1,
+    "montant_ttc": 28410.3,
+    "reglement": 28410.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15896/10",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 38392.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15688/10",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15826/10",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15919/10",
+    "montant_ht": 20313.39,
+    "tva": 3859.54,
+    "montant_ttc": 24172.93,
+    "reglement": 24172.93,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15535/10",
+    "montant_ht": 21938.45,
+    "tva": 4168.31,
+    "montant_ttc": 26106.76,
+    "reglement": 26106.76,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15904/10",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15930/10",
+    "montant_ht": 17744.35,
+    "tva": 3371.43,
+    "montant_ttc": 21115.78,
+    "reglement": 21115.78,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2026",
+    "num_fact": "15645/10",
+    "montant_ht": 24198.83,
+    "tva": 4597.78,
+    "montant_ttc": 28796.61,
+    "reglement": 28796.61,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2026",
+    "num_fact": "15833/10",
+    "montant_ht": 26455.19,
+    "tva": 5026.49,
+    "montant_ttc": 31481.68,
+    "reglement": 31481.68,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15686/10",
+    "montant_ht": 49522.83,
+    "tva": 9409.34,
+    "montant_ttc": 58932.17,
+    "reglement": 58932.17,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15678/10",
+    "montant_ht": 59911.34,
+    "tva": 11383.15,
+    "montant_ttc": 71294.49,
+    "reglement": 71294.49,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "15683/10",
+    "montant_ht": 30768.8,
+    "tva": 5846.07,
+    "montant_ttc": 36614.87,
+    "reglement": 36614.87,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/10/2025",
+    "num_fact": "43745/10",
+    "montant_ht": 30971.94,
+    "tva": 5884.67,
+    "montant_ttc": 36856.61,
+    "reglement": 36856.61,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "44308/11",
+    "montant_ht": 34527.97,
+    "tva": 6560.31,
+    "montant_ttc": 41088.28,
+    "reglement": 41088.28,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "44295/11",
+    "montant_ht": 80656.09,
+    "tva": 15324.66,
+    "montant_ttc": 95980.75,
+    "reglement": 95980.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "44296/11",
+    "montant_ht": 29036.19,
+    "tva": 5516.88,
+    "montant_ttc": 34553.07,
+    "reglement": 34553.07,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16010/11",
+    "montant_ht": 32501.42,
+    "tva": 6175.27,
+    "montant_ttc": 38676.69,
+    "reglement": 38676.69,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16011/11",
+    "montant_ht": 19118.48,
+    "tva": 3632.51,
+    "montant_ttc": 22750.99,
+    "reglement": 22750.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16121/11",
+    "montant_ht": 19118.48,
+    "tva": 3632.51,
+    "montant_ttc": 22750.99,
+    "reglement": 22750.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16457/11",
+    "montant_ht": 29824.83,
+    "tva": 5666.72,
+    "montant_ttc": 35491.55,
+    "reglement": 35491.55,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16454/11",
+    "montant_ht": 11614.48,
+    "tva": 2206.75,
+    "montant_ttc": 13821.23,
+    "reglement": 13821.23,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16125/11",
+    "montant_ht": 34604.45,
+    "tva": 6574.85,
+    "montant_ttc": 41179.3,
+    "reglement": 41179.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16019/11",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16358/11",
+    "montant_ht": 71396.78,
+    "tva": 13565.39,
+    "montant_ttc": 84962.17,
+    "reglement": 84962.17,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16469/11",
+    "montant_ht": 92151.07,
+    "tva": 17508.7,
+    "montant_ttc": 109659.77,
+    "reglement": 109659.77,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16471/11",
+    "montant_ht": 96357.14,
+    "tva": 18307.86,
+    "montant_ttc": 114665.0,
+    "reglement": 114665.0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16472/11",
+    "montant_ht": 74203.6,
+    "tva": 14098.68,
+    "montant_ttc": 88302.28,
+    "reglement": 88302.28,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16000/11",
+    "montant_ht": 34054.79,
+    "tva": 6470.41,
+    "montant_ttc": 40525.2,
+    "reglement": 40525.2,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16135/11",
+    "montant_ht": 45167.41,
+    "tva": 8581.81,
+    "montant_ttc": 53749.22,
+    "reglement": 53749.22,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16137/11",
+    "montant_ht": 67751.11,
+    "tva": 12872.71,
+    "montant_ttc": 80623.82,
+    "reglement": 80623.82,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16139/11",
+    "montant_ht": 48393.65,
+    "tva": 9194.79,
+    "montant_ttc": 57588.44,
+    "reglement": 57588.44,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16141/11",
+    "montant_ht": 67751.11,
+    "tva": 12872.71,
+    "montant_ttc": 80623.82,
+    "reglement": 80623.82,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16142/11",
+    "montant_ht": 51619.9,
+    "tva": 9807.78,
+    "montant_ttc": 61427.68,
+    "reglement": 61427.68,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16143/11",
+    "montant_ht": 51619.9,
+    "tva": 9807.78,
+    "montant_ttc": 61427.68,
+    "reglement": 61427.68,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16145/11",
+    "montant_ht": 45167.41,
+    "tva": 8581.81,
+    "montant_ttc": 53749.22,
+    "reglement": 53749.22,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/11/2025",
+    "num_fact": "16146/11",
+    "montant_ht": 58072.38,
+    "tva": 11033.75,
+    "montant_ttc": 69106.13,
+    "reglement": 69106.13,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "2026-09-01 00:00:00"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "Date",
+    "num_fact": "N° Fact",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "Date Payment",
+    "observation": "Observations"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16656/12",
+    "montant_ht": 26765.87,
+    "tva": 5085.52,
+    "montant_ttc": 31851.39,
+    "reglement": 31851.39,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17273/12",
+    "montant_ht": 23228.95,
+    "tva": 4413.5,
+    "montant_ttc": 27642.45,
+    "reglement": 27642.45,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16716/12",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 38392.3,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16902/12",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 38392.3,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17261/12",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17263/12",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16723/12",
+    "montant_ht": 25962.9,
+    "tva": 4932.95,
+    "montant_ttc": 30895.85,
+    "reglement": 30895.85,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16725/12",
+    "montant_ht": 44405.05,
+    "tva": 8436.96,
+    "montant_ttc": 52842.01,
+    "reglement": 52842.01,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16728/12",
+    "montant_ht": 31688.88,
+    "tva": 6020.89,
+    "montant_ttc": 37709.77,
+    "reglement": 37709.77,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17178/12",
+    "montant_ht": 32095.15,
+    "tva": 6098.08,
+    "montant_ttc": 38193.23,
+    "reglement": 38193.23,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16731/12",
+    "montant_ht": 35847.15,
+    "tva": 6810.96,
+    "montant_ttc": 42658.11,
+    "reglement": 42658.11,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17163/12",
+    "montant_ht": 37101.81,
+    "tva": 7049.34,
+    "montant_ttc": 44151.15,
+    "reglement": 44151.15,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16866/12",
+    "montant_ht": 17744.35,
+    "tva": 3371.43,
+    "montant_ttc": 21115.78,
+    "reglement": 21115.78,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17260/12",
+    "montant_ht": 16131.22,
+    "tva": 3064.93,
+    "montant_ttc": 19196.15,
+    "reglement": 19196.15,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16827/12",
+    "montant_ht": 22583.7,
+    "tva": 4290.9,
+    "montant_ttc": 26874.6,
+    "reglement": 26874.6,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17280/12",
+    "montant_ht": 27423.08,
+    "tva": 5210.39,
+    "montant_ttc": 32633.47,
+    "reglement": 32633.47,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16736/12",
+    "montant_ht": 32585.06,
+    "tva": 6191.16,
+    "montant_ttc": 38776.22,
+    "reglement": 38776.22,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16737/12",
+    "montant_ht": 44808.94,
+    "tva": 8513.7,
+    "montant_ttc": 53322.64,
+    "reglement": 53322.64,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "17161/12",
+    "montant_ht": 33756.06,
+    "tva": 6413.65,
+    "montant_ttc": 40169.71,
+    "reglement": 40169.71,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/12/2025",
+    "num_fact": "16741/12",
+    "montant_ht": 41821.68,
+    "tva": 7946.12,
+    "montant_ttc": 49767.8,
+    "reglement": 49767.8,
+    "date_reglement": "",
+    "observation": "CHEQUE 7362452"
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10189/01",
+    "montant_ht": 34413.26,
+    "tva": 6538.52,
+    "montant_ttc": 40951.78,
+    "reglement": 40951.78,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10331/01",
+    "montant_ht": 40445.29,
+    "tva": 7684.61,
+    "montant_ttc": 48129.9,
+    "reglement": 48129.9,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40339/01",
+    "montant_ht": 34125.71,
+    "tva": 6483.88,
+    "montant_ttc": 40609.59,
+    "reglement": 40609.59,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40342/01",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 46070.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40373/01",
+    "montant_ht": 40913.55,
+    "tva": 7773.57,
+    "montant_ttc": 48687.12,
+    "reglement": 48687.12,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40385/01",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 49909.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40376/01",
+    "montant_ht": 45298.72,
+    "tva": 8606.76,
+    "montant_ttc": 53905.48,
+    "reglement": 53905.48,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40405/01",
+    "montant_ht": 41292.1,
+    "tva": 7845.5,
+    "montant_ttc": 49137.6,
+    "reglement": 49137.6,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10322/01",
+    "montant_ht": 22181.72,
+    "tva": 4214.53,
+    "montant_ttc": 26396.25,
+    "reglement": 26396.25,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10216/01",
+    "montant_ht": 104578.0,
+    "tva": 19869.82,
+    "montant_ttc": 124447.82,
+    "reglement": 124447.82,
+    "date_reglement": "",
+    "observation": "TP223"
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10326/01",
+    "montant_ht": 16967.02,
+    "tva": 3223.73,
+    "montant_ttc": 20190.75,
+    "reglement": 20190.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10327/01",
+    "montant_ht": 57508.14,
+    "tva": 10926.55,
+    "montant_ttc": 68434.69,
+    "reglement": 68434.69,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10662/02",
+    "montant_ht": 26765.87,
+    "tva": 5085.52,
+    "montant_ttc": 31851.39,
+    "reglement": 31851.39,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10663/02",
+    "montant_ht": 30589.57,
+    "tva": 5812.02,
+    "montant_ttc": 36401.59,
+    "reglement": 36401.59,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10825/02",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 38392.3,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10433/02",
+    "montant_ht": 24267.17,
+    "tva": 4610.76,
+    "montant_ttc": 28877.93,
+    "reglement": 28877.93,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10811/02",
+    "montant_ht": 20265.58,
+    "tva": 3850.46,
+    "montant_ttc": 24116.04,
+    "reglement": 24116.04,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10431/02",
+    "montant_ht": 40950.85,
+    "tva": 7780.66,
+    "montant_ttc": 48731.51,
+    "reglement": 48731.51,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10818/02",
+    "montant_ht": 25809.95,
+    "tva": 4903.89,
+    "montant_ttc": 30713.84,
+    "reglement": 30713.84,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10428/02",
+    "montant_ht": 50556.6,
+    "tva": 9605.75,
+    "montant_ttc": 60162.35,
+    "reglement": 60162.35,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10816/02",
+    "montant_ht": 64524.87,
+    "tva": 12259.73,
+    "montant_ttc": 76784.6,
+    "reglement": 76784.6,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10817/02",
+    "montant_ht": 70977.36,
+    "tva": 13485.7,
+    "montant_ttc": 84463.06,
+    "reglement": 84463.06,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "41070/03",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 36548.62,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "41072/03",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 36548.62,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "40815/03",
+    "montant_ht": 42872.0,
+    "tva": 8145.68,
+    "montant_ttc": 51017.68,
+    "reglement": 51017.68,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11019/03",
+    "montant_ht": 16178.11,
+    "tva": 3073.84,
+    "montant_ttc": 19251.95,
+    "reglement": 19251.95,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11279/03",
+    "montant_ht": 35996.3,
+    "tva": 6839.3,
+    "montant_ttc": 42835.6,
+    "reglement": 42835.6,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11027/03",
+    "montant_ht": 22352.34,
+    "tva": 4246.94,
+    "montant_ttc": 26599.28,
+    "reglement": 26599.28,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "10890/03",
+    "montant_ht": 34125.71,
+    "tva": 6483.88,
+    "montant_ttc": 40609.59,
+    "reglement": 40609.59,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11035/03",
+    "montant_ht": 40950.85,
+    "tva": 7780.66,
+    "montant_ttc": 48731.51,
+    "reglement": 48731.51,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11037/03",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 52792.47,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "10876/03",
+    "montant_ht": 35237.96,
+    "tva": 6695.21,
+    "montant_ttc": 41933.17,
+    "reglement": 41933.17,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11039/03",
+    "montant_ht": 20475.42,
+    "tva": 3890.33,
+    "montant_ttc": 24365.75,
+    "reglement": 24365.75,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11283/03",
+    "montant_ht": 6825.14,
+    "tva": 1296.78,
+    "montant_ttc": 8121.92,
+    "reglement": 8121.92,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11042/03",
+    "montant_ht": 112033.42,
+    "tva": 21286.35,
+    "montant_ttc": 133319.77,
+    "reglement": 133319.77,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11290/03",
+    "montant_ht": 94186.95,
+    "tva": 17895.52,
+    "montant_ttc": 112082.47,
+    "reglement": 112082.47,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11043/03",
+    "montant_ht": 21328.56,
+    "tva": 4052.43,
+    "montant_ttc": 25380.99,
+    "reglement": 25380.99,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11341/03",
+    "montant_ht": 37190.7,
+    "tva": 7066.23,
+    "montant_ttc": 44256.93,
+    "reglement": 44256.93,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11015/03",
+    "montant_ht": 67751.11,
+    "tva": 12872.71,
+    "montant_ttc": 80623.82,
+    "reglement": 80623.82,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "41104/04",
+    "montant_ht": 35832.0,
+    "tva": 6808.08,
+    "montant_ttc": 42640.08,
+    "reglement": 42640.08,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "41130/04",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 36548.62,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2006",
+    "num_fact": "11656/04",
+    "montant_ht": 30333.97,
+    "tva": 5763.45,
+    "montant_ttc": 36097.42,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11811/04",
+    "montant_ht": 33974.03,
+    "tva": 6455.07,
+    "montant_ttc": 40429.1,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11665/04",
+    "montant_ht": 37026.4,
+    "tva": 7035.02,
+    "montant_ttc": 44061.42,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11474/04",
+    "montant_ht": 34125.71,
+    "tva": 6483.88,
+    "montant_ttc": 40609.59,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11476/04",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11660/04",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11456/04",
+    "montant_ht": 61072.37,
+    "tva": 11603.75,
+    "montant_ttc": 72676.12,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11458/04",
+    "montant_ht": 45807.87,
+    "tva": 8703.5,
+    "montant_ttc": 54511.37,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11469/04",
+    "montant_ht": 44262.31,
+    "tva": 8409.84,
+    "montant_ttc": 52672.15,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11471/04",
+    "montant_ht": 37386.6,
+    "tva": 7103.45,
+    "montant_ttc": 44490.05,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11635/04",
+    "montant_ht": 40950.85,
+    "tva": 7780.66,
+    "montant_ttc": 48731.51,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11464/04",
+    "montant_ht": 21840.45,
+    "tva": 4149.69,
+    "montant_ttc": 25990.14,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11465/04",
+    "montant_ht": 20816.68,
+    "tva": 3955.17,
+    "montant_ttc": 24771.85,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11627/04",
+    "montant_ht": 28438.09,
+    "tva": 5403.24,
+    "montant_ttc": 33841.33,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP227"
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11826/04",
+    "montant_ht": 40950.85,
+    "tva": 7780.66,
+    "montant_ttc": 48731.51,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP220"
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "11829/04",
+    "montant_ht": 38549.41,
+    "tva": 7324.39,
+    "montant_ttc": 45873.8,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP227"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "41489/05",
+    "montant_ht": 50961.06,
+    "tva": 9682.6,
+    "montant_ttc": 60643.66,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP228"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "41721/05",
+    "montant_ht": 36805.2,
+    "tva": 6992.99,
+    "montant_ttc": 43798.19,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP228"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "12225/05",
+    "montant_ht": 37695.01,
+    "tva": 7162.05,
+    "montant_ttc": 44857.06,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP129"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "12228/05",
+    "montant_ht": 51632.19,
+    "tva": 9810.12,
+    "montant_ttc": 61442.31,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP137"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "12239/05",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP203"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "12246/05",
+    "montant_ht": 46512.08,
+    "tva": 8837.3,
+    "montant_ttc": 55349.38,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP221"
+  },
+  {
+    "date_op": "31/05/2026",
+    "num_fact": "12249/05",
+    "montant_ht": 98623.29,
+    "tva": 18738.43,
+    "montant_ttc": 117361.72,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP223"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12412/06",
+    "montant_ht": 36805.2,
+    "tva": 6992.99,
+    "montant_ttc": 43798.19,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP129"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12376/06",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP137"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12394/06",
+    "montant_ht": 51567.73,
+    "tva": 9797.87,
+    "montant_ttc": 61365.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP198"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12503/06",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP198"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12373/06",
+    "montant_ht": 4436.34,
+    "tva": 842.9,
+    "montant_ttc": 5279.24,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP203"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12632/06",
+    "montant_ht": 22244.91,
+    "tva": 4226.53,
+    "montant_ttc": 26471.44,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP210"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12379/06",
+    "montant_ht": 42113.64,
+    "tva": 8001.59,
+    "montant_ttc": 50115.23,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP216"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12493/06",
+    "montant_ht": 45121.77,
+    "tva": 8573.14,
+    "montant_ttc": 53694.91,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP216"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12444/06",
+    "montant_ht": 35832.0,
+    "tva": 6808.08,
+    "montant_ttc": 42640.08,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP220"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12629/06",
+    "montant_ht": 39244.57,
+    "tva": 7456.47,
+    "montant_ttc": 46701.04,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP220"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12372/06",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP221"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12369/06",
+    "montant_ht": 65862.61,
+    "tva": 12513.9,
+    "montant_ttc": 78376.51,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 223"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12367/06",
+    "montant_ht": 70463.26,
+    "tva": 13388.02,
+    "montant_ttc": 83851.28,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 226"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12442/06",
+    "montant_ht": 38865.39,
+    "tva": 7384.42,
+    "montant_ttc": 46249.81,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP227"
+  },
+  {
+    "date_op": "30/06/2026",
+    "num_fact": "12663/06",
+    "montant_ht": 47775.99,
+    "tva": 9077.44,
+    "montant_ttc": 56853.43,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP227"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42389/07",
+    "montant_ht": 37538.28,
+    "tva": 7132.27,
+    "montant_ttc": 44670.55,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 218"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42391/07",
+    "montant_ht": 44489.81,
+    "tva": 8453.06,
+    "montant_ttc": 52942.87,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 218"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42392/06",
+    "montant_ht": 37538.28,
+    "tva": 7132.27,
+    "montant_ttc": 44670.55,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 218"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42205/07",
+    "montant_ht": 57351.41,
+    "tva": 10896.77,
+    "montant_ttc": 68248.18,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 228"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42399/07",
+    "montant_ht": 47523.2,
+    "tva": 9029.41,
+    "montant_ttc": 56552.61,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 228"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42222/07",
+    "montant_ht": 74823.78,
+    "tva": 14216.52,
+    "montant_ttc": 89040.3,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 235"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42227/07",
+    "montant_ht": 76846.03,
+    "tva": 14600.75,
+    "montant_ttc": 91446.78,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 235"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "42409/07",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 235"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "13243/07",
+    "montant_ht": 26289.44,
+    "tva": 4994.99,
+    "montant_ttc": 31284.43,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 128"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "13245/07",
+    "montant_ht": 30333.97,
+    "tva": 5763.45,
+    "montant_ttc": 36097.42,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 128"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12971/07",
+    "montant_ht": 31142.86,
+    "tva": 5917.14,
+    "montant_ttc": 37060.0,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 129"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12914/07",
+    "montant_ht": 34125.71,
+    "tva": 6483.88,
+    "montant_ttc": 40609.59,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 137"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12923/07",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 203"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "13375/07",
+    "montant_ht": 34125.71,
+    "tva": 6483.88,
+    "montant_ttc": 40609.59,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 220"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12926/07",
+    "montant_ht": 18200.38,
+    "tva": 3458.07,
+    "montant_ttc": 21658.45,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 221"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12928/07",
+    "montant_ht": 98623.29,
+    "tva": 18738.43,
+    "montant_ttc": 117361.72,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 223"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12931/07",
+    "montant_ht": 70298.96,
+    "tva": 13356.8,
+    "montant_ttc": 83655.76,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 226"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "12932/07",
+    "montant_ht": 26858.2,
+    "tva": 5103.06,
+    "montant_ttc": 31961.26,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 226"
+  },
+  {
+    "date_op": "31/07/2026",
+    "num_fact": "13374/07",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP 227"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "42727/08",
+    "montant_ht": 52578.86,
+    "tva": 9989.98,
+    "montant_ttc": 62568.84,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP218"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "42780/08",
+    "montant_ht": 44489.81,
+    "tva": 8453.06,
+    "montant_ttc": 52942.87,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP218"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "42755/08",
+    "montant_ht": 56218.94,
+    "tva": 10681.6,
+    "montant_ttc": 66900.54,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP228"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "42744/08",
+    "montant_ht": 56205.04,
+    "tva": 10678.96,
+    "montant_ttc": 66884.0,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP235"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "43172/08",
+    "montant_ht": 42145.25,
+    "tva": 8007.6,
+    "montant_ttc": 50152.85,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP235"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13537/08",
+    "montant_ht": 27502.78,
+    "tva": 5225.53,
+    "montant_ttc": 32728.31,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP128"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13465/08",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP129"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13938/08",
+    "montant_ht": 64712.45,
+    "tva": 12295.37,
+    "montant_ttc": 77007.82,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP129"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13669/08",
+    "montant_ht": 20475.42,
+    "tva": 3890.33,
+    "montant_ttc": 24365.75,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP137"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13941/08",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP137"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13952/08",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP203"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13953/08",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP203"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13543/08",
+    "montant_ht": 33367.36,
+    "tva": 6339.8,
+    "montant_ttc": 39707.16,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP210"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13544/08",
+    "montant_ht": 26289.44,
+    "tva": 4994.99,
+    "montant_ttc": 31284.43,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP210"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13422/08",
+    "montant_ht": 32229.84,
+    "tva": 6123.67,
+    "montant_ttc": 38353.51,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP216"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13621/08",
+    "montant_ht": 42113.64,
+    "tva": 8001.59,
+    "montant_ttc": 50115.23,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP216"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13540/08",
+    "montant_ht": 37538.28,
+    "tva": 7132.27,
+    "montant_ttc": 44670.55,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP220"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13560/08",
+    "montant_ht": 22864.22,
+    "tva": 4344.2,
+    "montant_ttc": 27208.42,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP221"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13958/08",
+    "montant_ht": 25076.08,
+    "tva": 4764.46,
+    "montant_ttc": 29840.54,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP221"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13565/08",
+    "montant_ht": 47434.73,
+    "tva": 9012.6,
+    "montant_ttc": 56447.33,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP223"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13985/08",
+    "montant_ht": 116684.64,
+    "tva": 22170.08,
+    "montant_ttc": 138854.72,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP223"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13445/08",
+    "montant_ht": 26276.81,
+    "tva": 4992.59,
+    "montant_ttc": 31269.4,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP225"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13607/08",
+    "montant_ht": 23887.99,
+    "tva": 4538.72,
+    "montant_ttc": 28426.71,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP225"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13612/08",
+    "montant_ht": 24229.25,
+    "tva": 4603.56,
+    "montant_ttc": 28832.81,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP225"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13562/08",
+    "montant_ht": 27300.56,
+    "tva": 5187.11,
+    "montant_ttc": 32487.67,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP226"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13963/08",
+    "montant_ht": 47775.99,
+    "tva": 9077.44,
+    "montant_ttc": 56853.43,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP226"
+  },
+  {
+    "date_op": "31/08/2026",
+    "num_fact": "13673/08",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP227"
+  },
+  {
+    "date_op": "30/09/2026",
+    "num_fact": "43552/09",
+    "montant_ht": 48534.34,
+    "tva": 9221.52,
+    "montant_ttc": 57755.86,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP228"
+  },
+  {
+    "date_op": "30/09/2026",
+    "num_fact": "43539/09",
+    "montant_ht": 23287.64,
+    "tva": 4424.65,
+    "montant_ttc": 27712.29,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP235"
+  },
+  {
+    "date_op": "30/09/2026",
+    "num_fact": "14527/09",
+    "montant_ht": 51567.73,
+    "tva": 9797.87,
+    "montant_ttc": 61365.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP198"
+  },
+  {
+    "date_op": "30/09/2026",
+    "num_fact": "14529/09",
+    "montant_ht": 51567.73,
+    "tva": 9797.87,
+    "montant_ttc": 61365.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP198"
+  },
+  {
+    "date_op": "30/09/2026",
+    "num_fact": "14534/09",
+    "montant_ht": 51567.73,
+    "tva": 9797.87,
+    "montant_ttc": 61365.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP198"
+  },
+  {
+    "date_op": "30/09/2026",
+    "num_fact": "14209/09",
+    "montant_ht": 33519.02,
+    "tva": 6368.61,
+    "montant_ttc": 39887.63,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": "TP216"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "OBJET:",
+    "num_fact": "Factue A Payée",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 8467968.0,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10189/01",
+    "montant_ht": 34413.26,
+    "tva": 6538.52,
+    "montant_ttc": 40951.78,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10331/01",
+    "montant_ht": 40445.29,
+    "tva": 7684.61,
+    "montant_ttc": 48129.9,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40339/01",
+    "montant_ht": 34125.7,
+    "tva": 6483.88,
+    "montant_ttc": 40609.58,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40342/01",
+    "montant_ht": 38714.92,
+    "tva": 7355.83,
+    "montant_ttc": 46070.75,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40373/01",
+    "montant_ht": 40913.55,
+    "tva": 7773.57,
+    "montant_ttc": 48687.12,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40385/01",
+    "montant_ht": 41941.17,
+    "tva": 7968.82,
+    "montant_ttc": 49909.99,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40376/01",
+    "montant_ht": 45298.72,
+    "tva": 8606.76,
+    "montant_ttc": 53905.48,
+    "reglement": -0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "40405/01",
+    "montant_ht": 41292.1,
+    "tva": 7845.5,
+    "montant_ttc": 49137.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10322/01",
+    "montant_ht": 22181.72,
+    "tva": 4214.53,
+    "montant_ttc": 26396.25,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10216/01",
+    "montant_ht": 104578.08,
+    "tva": 19869.84,
+    "montant_ttc": 124447.92,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10326/01",
+    "montant_ht": 16987.02,
+    "tva": 3227.53,
+    "montant_ttc": 20214.55,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/01/2026",
+    "num_fact": "10327/01",
+    "montant_ht": 57508.14,
+    "tva": 10926.55,
+    "montant_ttc": 68434.69,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10662/02",
+    "montant_ht": 26765.87,
+    "tva": 5085.52,
+    "montant_ttc": 31851.39,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10663/02",
+    "montant_ht": 30589.57,
+    "tva": 5812.02,
+    "montant_ttc": 36401.59,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10825/02",
+    "montant_ht": 32262.44,
+    "tva": 6129.86,
+    "montant_ttc": 38392.3,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10433/02",
+    "montant_ht": 24267.17,
+    "tva": 4610.76,
+    "montant_ttc": 28877.93,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10811/02",
+    "montant_ht": 20265.58,
+    "tva": 3850.46,
+    "montant_ttc": 24116.04,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10431/02",
+    "montant_ht": 40950.85,
+    "tva": 7780.66,
+    "montant_ttc": 48731.51,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10818/02",
+    "montant_ht": 25809.95,
+    "tva": 4903.89,
+    "montant_ttc": 30713.84,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10428/02",
+    "montant_ht": 50556.6,
+    "tva": 9605.75,
+    "montant_ttc": 60162.35,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10816/02",
+    "montant_ht": 64524.87,
+    "tva": 12259.73,
+    "montant_ttc": 76784.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "28/02/2026",
+    "num_fact": "10817/02",
+    "montant_ht": 70977.36,
+    "tva": 13485.7,
+    "montant_ttc": 84463.06,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "41070/03",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "41072/03",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "40815/03",
+    "montant_ht": 42872.0,
+    "tva": 8145.68,
+    "montant_ttc": 51017.68,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11019/03",
+    "montant_ht": 16178.11,
+    "tva": 3073.84,
+    "montant_ttc": 19251.95,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11279/03",
+    "montant_ht": 35996.3,
+    "tva": 6839.3,
+    "montant_ttc": 42835.6,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11027/03",
+    "montant_ht": 22352.34,
+    "tva": 4246.94,
+    "montant_ttc": 26599.28,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "10890/03",
+    "montant_ht": 34125.71,
+    "tva": 6483.88,
+    "montant_ttc": 40609.59,
+    "reglement": 0.1,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11035/03",
+    "montant_ht": 40950.85,
+    "tva": 7780.66,
+    "montant_ttc": 48731.51,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11037/03",
+    "montant_ht": 44363.42,
+    "tva": 8429.05,
+    "montant_ttc": 52792.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "10876/03",
+    "montant_ht": 35237.96,
+    "tva": 6695.21,
+    "montant_ttc": 41933.17,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11039/03",
+    "montant_ht": 20475.42,
+    "tva": 3890.33,
+    "montant_ttc": 24365.75,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11283/03",
+    "montant_ht": 6825.14,
+    "tva": 1296.78,
+    "montant_ttc": 8121.92,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11042/03",
+    "montant_ht": 112033.42,
+    "tva": 21286.35,
+    "montant_ttc": 133319.77,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11290/03",
+    "montant_ht": 94186.95,
+    "tva": 17895.52,
+    "montant_ttc": 112082.47,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11043/03",
+    "montant_ht": 21328.56,
+    "tva": 4052.43,
+    "montant_ttc": 25380.99,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11341/03",
+    "montant_ht": 37190.7,
+    "tva": 7066.23,
+    "montant_ttc": 44256.93,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "31/03/2026",
+    "num_fact": "11015/03",
+    "montant_ht": 67751.11,
+    "tva": 12872.71,
+    "montant_ttc": 80623.82,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "41104/04",
+    "montant_ht": 35832.0,
+    "tva": 6808.08,
+    "montant_ttc": 42640.08,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "30/04/2026",
+    "num_fact": "41130/04",
+    "montant_ht": 30713.13,
+    "tva": 5835.49,
+    "montant_ttc": 36548.62,
+    "reglement": 0,
+    "date_reglement": "",
+    "observation": ""
+  },
+  {
+    "date_op": "NaT",
+    "num_fact": "NaT",
+    "montant_ht": 0,
+    "tva": 0,
+    "montant_ttc": 0,
+    "reglement": 0,
+    "date_reglement": "NaT",
+    "observation": "NaT"
+  }
+]
